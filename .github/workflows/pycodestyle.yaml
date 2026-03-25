@@ -1,0 +1,9 @@
+on: ["push"]
+
+name: Pycodestyle
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+    - name: pycodestyle
+      uses: andymckay/pycodestyle-action@0.1.3

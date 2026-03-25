@@ -1,0 +1,35 @@
+# Specific files and folders
+data/
+data_images/
+data_images_segmented_/
+data_segmented_/
+res/
+postprocess/depth_segmentation/model/
+postprocess/encoder4editing/model/
+postprocess/segmentation/model/
+postprocess/gfp_gan/model/
+
+# Projection
+projection/
+!projection/50_itr
+!projection/250_itr
+!projection/1000_itr
+**/projected_images
+
+# General (Python)
+*egg-info
+*.pyc
+__pycache__/
+.env
+.venv/
+.mypy_cache
+.vscode
+.DS_Store
+
+# Submission
+**.zip
+*.pptx
+
+# Generated presentation material
+presentation_assets/candidates/
+presentation_assets/candidate_sheets/

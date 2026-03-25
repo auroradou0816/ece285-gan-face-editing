@@ -1,0 +1,7 @@
+Recommended files for PPT (use *__pair.png first):
+1_0_0_0_0_0_1_1_0_0__A_2__pair.png
+2_0_0_0_0_1_0_2_0_0__A_2__pair.png
+3_0_0_0_1_0_0_1_0_0__A_2__pair.png
+4_1_1_0_0_1_0_4_1_2__A_2__pair.png
+5_1_1_0_0_1_0_4_1_2__Hc_1__pair.png
+6_0_0_1_0_1_0_1_0_0__Sk_1__pair.png
